@@ -155,7 +155,7 @@ export default function About(){
           <p className="about-desc">
 
 
-            我是 Norman，
+            我是 孙浩栋，
 
             一名专注数字体验的 UI / 视觉设计师。
 
