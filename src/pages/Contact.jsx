@@ -95,6 +95,14 @@ export default function Contact(){
 }
 
 
+<div className="hero-number">
+
+04
+
+</div>
+
+
+
 
 </section>
 

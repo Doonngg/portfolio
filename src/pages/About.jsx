@@ -327,6 +327,14 @@ export default function About(){
 
 
 
+<div className="hero-number">
+
+03
+
+</div>
+
+
+
 
     </section>
 

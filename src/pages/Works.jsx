@@ -4,13 +4,13 @@ import Modal from "../components/Modal";
 
 
 const works=[
- {title:"奶茶小程序",type:"UI设计",year:"2026",image:"/images/01.jpg"},
- {title:"财经APP",type:"UI设计",year:"2026",image:"/images/02.jpg"},
- {title:"抽奖H5",type:"UI设计",year:"2025",image:"/images/03.jpg"},
- {title:"电视大屏",type:"UI设计",year:"2025",image:"/images/04.jpg"},
- {title:"数据大屏",type:"UI设计",year:"2025",image:"/images/05.jpg"},
- {title:"VIP落地页",type:"UI设计",year:"2025",image:"/images/06.jpg"},
- {title:"游戏UI",type:"UI设计",year:"2025",image:"/images/07.jpg"}
+ {title:"奶茶点单",type:"小程序",year:"2026",image:"/images/01.jpg"},
+ {title:"期货财经",type:"APP",year:"2026",image:"/images/02.jpg"},
+ {title:"618抽奖",type:"网页",year:"2025",image:"/images/03.jpg"},
+ {title:"课堂管理",type:"电视大屏",year:"2025",image:"/images/04.jpg"},
+ {title:"数据大屏",type:"数据可视化",year:"2025",image:"/images/05.jpg"},
+ {title:"VIP落地页",type:"网页",year:"2025",image:"/images/06.jpg"},
+ {title:"农牧场游戏",type:"APP",year:"2025",image:"/images/07.jpg"}
 ];
 
 
@@ -126,6 +126,14 @@ export default function Works(){
 
    )
   }
+
+
+<div className="hero-number">
+
+02
+
+</div>
+
 
 
 
